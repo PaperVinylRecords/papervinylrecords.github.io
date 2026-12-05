@@ -1,7 +1,7 @@
 const artistData = {
     'wilrhy': { 
-        name: 'WilRhy', 
-        desc: "WilRhy is an instrumentalist, producer, and composer and is the founder of Paper Vinyl Records.", 
+        name: 'Mace W-B', 
+        desc: "Mace W-B (formerly known as WilRhy), is an multi-instrumentalist, producer, composer-songwriter, book author and is the founder of Paper Vinyl Records.", 
         img: 'images /wilrhy.jpg', 
         spotify: 'https://open.spotify.com/artist/1b29I5ZHtYsY0QF2NDxAai?si=oYvrDnruQcC5TyGxpE467w', 
         soundcloud: '', 
